@@ -1,0 +1,13 @@
+CompileFlags:
+  Add:
+    - "-std=c++23"
+    - "-stdlib=libc++"
+    - "-fexperimental-library"
+    - "-isystem"
+    -  "/usr/bin/../include/c++/v1"
+
+  Compiler: clang++
+
+InlayHints:
+  BlockEnd: true
+

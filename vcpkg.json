@@ -1,0 +1,8 @@
+{
+  "name": "ceye",
+  "version": "1.0.0",
+  "dependencies": [
+    "opencv",
+    "ffmpeg"
+  ]
+}
