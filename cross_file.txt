@@ -1,0 +1,17 @@
+[binaries]
+c = 'aarch64-linux-gnu-gcc'
+cpp = 'aarch64-linux-gnu-g++'
+ar = 'aarch64-linux-gnu-ar'
+strip = 'aarch64-linux-gnu-strip'
+pkgconfig = 'pkg-config'
+
+[properties]
+# The magic link: Force Meson to look ONLY in vcpkg's ARM64 directory for dependencies
+pkg_config_libdir = '/opt/vcpkg/installed/arm64-linux/lib/pkgconfig'
+sys_root = '/usr/aarch64-linux-gnu'
+
+[host_machine]
+system = 'linux'
+cpu_family = 'aarch64'
+cpu = 'arm64'
+endian = 'little'

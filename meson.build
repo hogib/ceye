@@ -6,16 +6,15 @@ project('ceye', 'cpp',
   ]
 )
 
-opencv_dep = dependency('opencv5')
 ffmpeg_deps = [
-  dependency('libavdevice'),
-  dependency('libavformat'),
-  dependency('libavcodec'),
-  dependency('libavutil'),
-  dependency('libswscale')
+  dependency('libavdevice', static: true),
+  dependency('libavformat', static: true),
+  dependency('libavcodec', static: true),
+  dependency('libavutil', static: true),
+  dependency('libswscale', static: true)
 ]
 
-executable('my_app',
+executable('ceye',
   sources : 'src/main.cpp',
-  dependencies : [opencv_dep, ffmpeg_deps],
+  dependencies : [ ffmpeg_deps],
 )
